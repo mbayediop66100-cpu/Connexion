@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background:green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    width: 340px;
+    padding: 30px;
+    background: #f0f0f0;
+    border-radius: 20px;
+    box-shadow: 
+        10px 10px 20px #cfcfcf,
+        -10px -10px 20px #ffffff;
+    text-align: center;
+}
+
+.login-card h2 {
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 14px;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 12px;
+    background: #e6e6e6;
+    box-shadow: 
+        inset 5px 5px 10px #cfcfcf,
+        inset -5px -5px 10px #ffffff;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: #6a67ce;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: #5a57c7;
+}
+
